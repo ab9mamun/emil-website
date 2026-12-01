@@ -17,6 +17,8 @@ design:
 ## <center>**2026**</center>
 
 - - -
+* \[2026-12] Congratulations to Reza for passing his PhD Comprehensive Exam and for successfully defending his PhD Proposal .
+
 * \[2026-11] Saman's paper titled *["Understanding Associations Between Behavioral Factors and Glycemic Outcomes in Patients with Type 1 Diabetes using Automated Insulin Delivery Systems: Longitudinal Observational Study"](https://doi.org/10.2196/94692)* has been accepted for publication in the [JMIR (Journal of Medical Internet Research) Diabetes](https://diabetes.jmir.org).
 
 * \[2026-11] Congratulations to Ebi for passing his PhD Qualifying Exam.
